@@ -40,3 +40,12 @@ Here are the box types you’ll need to get started:
 **Comment Boxes** simply allow us to display text and numbers in our patches. Comments don’t have any effect on the function of the patch, but are critical for understanding the intent and function of the patches we create. You should use comments with the idea that they will help other people (and potentially yourself at a later time) understand what your patch does, or is supposed to do. You can create a comment box by pressing Command + 5 or clicking Put > Comment in the PD program menu.
 
 There is another type, called a symbol, that we’ll cover later on.
+
+***
+
+Once you’ve created some box types, you’ll be able to connect them to one another. Most boxes have one or more inlets and outlets. 
+An inlet is where data enters a box. If a box has inlets, they will be positioned on the top of the box.
+An outlet is where data exits a box. If a box has outlets, they will be positioned on the bottom of the box.
+
+If you hover over the outlet on any box, your mouse cursor will turn into a circle. Once you see this circle, you can click and drag to create a patch cord. Drag the end of the patch cord to the inlet of another box, and you’ll have connected those two boxes. Any data that comes from the outlet of the first box will go into the inlet of the second box.
+To try this out, create a number box. Then create an object box. Type the word ‘print’ into the object box and press Enter. You’ve now created a [print] object. Connect the outlet of the number box to the inlet of the print object. Now leave edit mode and drag the number box to change its values. If you open your PD window, you should see that the numbers you dragged appeared there.
