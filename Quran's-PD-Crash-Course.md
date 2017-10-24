@@ -23,3 +23,19 @@ A new patch window starts in Edit Mode. In edit mode, you can make changes to th
 [https://youtu.be/Xngc6lB4XMk](https://youtu.be/Xngc6lB4XMk)
 
 In short, you build and edit patches in edit mode, and you use them (like you’d use any other program) when you’re not in edit mode.
+
+***
+
+When working with a Pure Data patch in edit mode, you’ll be mostly creating different kinds of “boxes” and connecting them with virtual cables. This is a type of programming that is visual in nature, simpler than a text-based programming language, and extremely useful for visualizing audio signal flow.
+
+Here are the box types you’ll need to get started:
+**Object Boxes** take data into one or more inlets, make some changes to it, and send the changed data out of one or more outlets. Some objects change instantaneous data, and others change continuous digital signals. Object boxes do most of the “work” in your patches. There are many different object boxes that perform different tasks. You determine what kind of object box to use by typing the name of it into the box. You’ll learn about several object boxes. You can create new object boxes by pressing Command + 1 or clicking Put > Object in the PD program menu.
+
+**Message Boxes** allow us to store and send specially formatted data. A message box might contain numbers, text, or “lists” that include some combination of the two. We can type anything into a message box and send it to other boxes. Most often, we use message boxes to send predefined commands to object boxes to affect the functions of that object box, so the messages we create depend on the object we plan to send it to, and what that particular object “understands”. You can create new object boxes by pressing Command + 2 or clicking Put > Message in the PD program menu.
+
+
+**Number Boxes** are used to display and modify integer and decimal number values. If numerical data is received into the inlet of a number box, it will display that number. This is helpful for monitoring changes in patches that happen in real time. Number boxes also send data out of an outlet when changed. This means that we can change the displayed value manually (when our patch is not in edit mode - otherwise clicking and dragging just moves the box onscreen) by typing a number and pressing enter, or by clicking and dragging the number box to change it gradually. If we press and hold the Shift button while clicking and dragging on a number box, we can make fine adjustments to the value. You can create new number boxes by pressing Command + 3 or clicking Put > Number in the PD program menu.
+
+**Comment Boxes** simply allow us to display text and numbers in our patches. Comments don’t have any effect on the function of the patch, but are critical for understanding the intent and function of the patches we create. You should use comments with the idea that they will help other people (and potentially yourself at a later time) understand what your patch does, or is supposed to do. You can create a comment box by pressing Command + 5 or clicking Put > Comment in the PD program menu.
+
+There is another type, called a symbol, that we’ll cover later on.
