@@ -34,6 +34,7 @@ Here are the box types you’ll need to get started:
 
 **Message Boxes** allow us to store and send specially formatted data. A message box might contain numbers, text, or “lists” that include some combination of the two. We can type anything into a message box and send it to other boxes. Most often, we use message boxes to send predefined commands to object boxes to affect the functions of that object box, so the messages we create depend on the object we plan to send it to, and what that particular object “understands”. You can create new object boxes by pressing Command + 2 or clicking Put > Message in the PD program menu.
 
+![](/tutorial-media/images/messageBox.png)
 
 **Number Boxes** are used to display and modify integer and decimal number values. If numerical data is received into the inlet of a number box, it will display that number. This is helpful for monitoring changes in patches that happen in real time. Number boxes also send data out of an outlet when changed. This means that we can change the displayed value manually (when our patch is not in edit mode - otherwise clicking and dragging just moves the box onscreen) by typing a number and pressing enter, or by clicking and dragging the number box to change it gradually. If we press and hold the Shift button while clicking and dragging on a number box, we can make fine adjustments to the value. You can create new number boxes by pressing Command + 3 or clicking Put > Number in the PD program menu.
 
