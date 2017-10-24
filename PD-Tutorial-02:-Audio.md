@@ -16,6 +16,8 @@ To fully conceptualize what a digital audio signal really is, it can be helpful 
 1. Each snapshot's amplitude value and order (index) is stored on a digital storage device (hard drive). We call each of these snapshots a sample, and rate at which they are taken (or played back) the sampling rate. The series of stored individual amplitudes constitutes our digital recording.
 
 **[adc~]:** Analog to Digital Converter: This DSP object receives signals from your computer or audio interface’s analog-to-digital converter, so you can use live audio in your patches. We can specify which input channels to receive audio signals from, but it defaults to channels 1 and 2.
+
+![adc object in PD](pdEnvironmentMachine/tutorial-media/images/adc.png)
 ***
 ## Digital-to-Analog Conversion
 When playing back a recording or generating tones, our cellphones, MP3 players, computers, audio interfaces and other digital audio devices use an internal component known as the Digital to Analog Converter (DAC). This component reads a digital signal and converts the individual samples to a continuous electrical signal. This electrical signal is converted to kinetic energy in our speakers or headphones to move the cones and create disturbances in the air molecules between the speaker cones and our eardrums.
@@ -24,6 +26,7 @@ The DAC converts discrete digital signals to continuous electrical ones, and our
 
 **[dac~]:** Digital to Analog Converter: This DSP object communicates incoming signals to your computer or audio interface’s digital-to-analog converter, so you can hear them. We can specify which channels to send output to, but it defaults to channels 1 and 2 (left and right stereo).
 
+![dac object in PD](pdEnvironmentMachine/tutorial-media/images/dac.png)
 ***
 
 ### Arguments
